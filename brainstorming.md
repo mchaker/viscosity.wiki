@@ -1,3 +1,5 @@
+(discussing FPGA acceleration of an exchange)
+```
 seems like the latency for transaction verification is not that high
 Kinda makes sense
 a full node will verify each transaction from the very beginning
@@ -8,7 +10,9 @@ The node always knows that A has Y amount and its easy to know if X is <= Y
 Hmm
 The binance exchange went from founded to unicorn in 3months
 Wth
+```
 ### Let me pitch you another idea
+```
 Multi-Altcoin staking node
 High-uptime, high-security cluster of low power cpus,  capable of staking multiple coins
 Internally, they are either multiple pi’s with separate storage units
@@ -19,3 +23,4 @@ That steals private keys and other wallets
 If the wallet isnt being run in an isolated VM or drive entirely
 Theres a chance all of your wallets are compromised
 This nifty cluster replaces that with a cost effective and elegant solution
+```
