@@ -1,4 +1,7 @@
-goal: crypto exchange for new/seedling cryptocurrencies that need a place to grow
+# Goal
+Crypto exchange for new/seedling cryptocurrencies that need a place to grow
+
+---
 
 idea sparks:
 * real quant firms use FPGAs to trade (must be some reason -- hint: fast)
