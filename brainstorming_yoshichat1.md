@@ -7,6 +7,13 @@ You significantly lower cpu consumption on exchanges
 ```
 
 ```
+I'd also speedup the latency for mining pool nodes
+Since the nodes are the ones that pick and choose the transactions in the block
+The pool nodes verify and assemble the transactions in a block and then sends the block to the asic miners for mining
+Lower latency => miners can have more time to work on the block
+```
+
+```
 seems like the latency for transaction verification is not that high
 Kinda makes sense
 a full node will verify each transaction from the very beginning
