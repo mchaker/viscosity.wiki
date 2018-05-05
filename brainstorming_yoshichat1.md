@@ -1,5 +1,12 @@
 (discussing FPGA acceleration of an exchange)
 ```
+very interesting
+you have a point though
+If you can speedup asymmetric signature verification
+You significantly lower cpu consumption on exchanges
+```
+
+```
 seems like the latency for transaction verification is not that high
 Kinda makes sense
 a full node will verify each transaction from the very beginning
