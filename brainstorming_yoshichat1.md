@@ -3,10 +3,14 @@
 For new coins*
 And I mean Bitcoin verification takes a while
 So e.g. altcoins with smaller nets
+
 > Do you mean transaction verification or block creation/chain verification?
+
 Transaction, so e.g. people can get coins into or out of an exchange quicker
+
 > Ah I see, you have a valid point
 > The hashing algo has a lot to do with the speed
+
 _Or even on the exchange, bulk orders for currency pairs could be accelerated (not on the blockchain, since just local) since the fpga would be like a pipeline_
 _Funneling orders through a pipeline_
 _IDK algo firms use fpgas for nasdaq etc lol_
