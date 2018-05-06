@@ -1,7 +1,9 @@
 (discussing FPGA acceleration of an exchange)
 
 _For new coins*_
+
 _And I mean Bitcoin verification takes a while_
+
 _So e.g. altcoins with smaller nets_
 
 > Do you mean transaction verification or block creation/chain verification?
