@@ -1,12 +1,12 @@
 (discussing FPGA acceleration of an exchange)
 
-For new coins*
-And I mean Bitcoin verification takes a while
-So e.g. altcoins with smaller nets
+_For new coins*_
+_And I mean Bitcoin verification takes a while_
+_So e.g. altcoins with smaller nets_
 
 > Do you mean transaction verification or block creation/chain verification?
 
-Transaction, so e.g. people can get coins into or out of an exchange quicker
+_Transaction, so e.g. people can get coins into or out of an exchange quicker_
 
 > Ah I see, you have a valid point
 > The hashing algo has a lot to do with the speed
